@@ -1,0 +1,49 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Copyright (C) 2026 Torsten B. (https://github.com/trstnbde) -->
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b4f96">
+<title>BwDLZ Lindenhagen</title>
+<link rel="manifest" href="/manifest.webmanifest" crossorigin="use-credentials">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/NotoSans-wdth-wght-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/app.css">
+<script type="module" src="/js/app.js"></script>
+</head>
+<body data-phase="boot">
+<div class="app">
+  <header class="appbar">
+    <div class="brand">
+      <span class="brand__mark" aria-hidden="true">🏛️</span>
+      <span id="brand-name" class="brand__name"></span>
+    </div>
+    <nav id="progress" class="progress"></nav>
+    <div class="appbar__right">
+      <div id="time-stat" class="appbar__stat" hidden>
+        <span id="countdown-label" class="appbar__label"></span>
+        <span id="countdown" class="appbar__value countdown tabular" role="timer">--:--</span>
+      </div>
+      <div id="id-stat" class="appbar__stat" hidden>
+        <span id="id-label" class="appbar__label"></span>
+        <span id="id-badge" class="appbar__value tabular"></span>
+      </div>
+    </div>
+  </header>
+  <div id="banner-area" class="banner-area"></div>
+  <main id="main" class="main" tabindex="-1">
+    <noscript><p class="card">Bitte aktivieren Sie JavaScript.</p></noscript>
+  </main>
+  <footer class="statusbar">
+    <span id="save-status" class="statusbar__save"></span>
+    <nav id="legal" class="statusbar__legal"></nav>
+    <span class="statusbar__conn"><span id="conn-status"></span></span>
+  </footer>
+</div>
+<div id="notices" class="notices"></div>
+<div id="announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

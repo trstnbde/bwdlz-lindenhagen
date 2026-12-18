@@ -1,0 +1,378 @@
+{
+    "variant": "B",
+    "marker": "KEYSAMPLE-B-81d2c4b0",
+    "late": {
+        "target": "1-02"
+    },
+    "items": {
+        "1-01": {
+            "klasse": {
+                "points": 1,
+                "correct": [
+                    "sofort",
+                    "heute"
+                ]
+            },
+            "zustaendigkeit": {
+                "points": 1,
+                "correct": [
+                    "sg3"
+                ]
+            },
+            "schritt": {
+                "points": 1,
+                "correct": [
+                    "selbst"
+                ]
+            }
+        },
+        "1-02": {
+            "klasse": {
+                "points": 6,
+                "correct": [
+                    "sofort",
+                    "heute"
+                ]
+            },
+            "zustaendigkeit": {
+                "points": 1,
+                "correct": [
+                    "sg3"
+                ]
+            },
+            "schritt": {
+                "points": 1,
+                "correct": [
+                    "selbst"
+                ]
+            }
+        },
+        "1-03": {
+            "klasse": {
+                "points": 1,
+                "correct": [
+                    "diese_woche"
+                ]
+            },
+            "zustaendigkeit": {
+                "points": 1,
+                "correct": [
+                    "sg3"
+                ]
+            },
+            "schritt": {
+                "points": 1,
+                "correct": [
+                    "unterlagen_anfordern"
+                ]
+            }
+        },
+        "1-04": {
+            "klasse": {
+                "points": 1,
+                "correct": [
+                    "heute",
+                    "sofort"
+                ]
+            },
+            "zustaendigkeit": {
+                "points": 1,
+                "correct": [
+                    "sg2"
+                ]
+            },
+            "schritt": {
+                "points": 1,
+                "correct": [
+                    "weiterleiten"
+                ]
+            }
+        },
+        "1-05": {
+            "klasse": {
+                "points": 1,
+                "correct": [
+                    "heute",
+                    "sofort"
+                ]
+            },
+            "zustaendigkeit": {
+                "points": 1,
+                "correct": [
+                    "sg1"
+                ]
+            },
+            "schritt": {
+                "points": 1,
+                "correct": [
+                    "weiterleiten"
+                ]
+            }
+        },
+        "1-06": {
+            "klasse": {
+                "points": 1,
+                "correct": [
+                    "ablegen"
+                ]
+            },
+            "zustaendigkeit": {
+                "points": 1,
+                "correct": [
+                    "keine"
+                ]
+            },
+            "schritt": {
+                "points": 1,
+                "correct": [
+                    "ablegen"
+                ]
+            }
+        },
+        "1-07": {
+            "klasse": {
+                "points": 1,
+                "correct": [
+                    "heute",
+                    "sofort"
+                ]
+            },
+            "zustaendigkeit": {
+                "points": 1,
+                "correct": [
+                    "sg3"
+                ]
+            },
+            "schritt": {
+                "points": 1,
+                "correct": [
+                    "termin_verschieben"
+                ]
+            }
+        },
+        "1-08": {
+            "klasse": {
+                "points": 1,
+                "correct": [
+                    "diese_woche"
+                ]
+            },
+            "zustaendigkeit": {
+                "points": 1,
+                "correct": [
+                    "sg1"
+                ]
+            },
+            "schritt": {
+                "points": 1,
+                "correct": [
+                    "weiterleiten"
+                ]
+            }
+        },
+        "1-09": {
+            "klasse": {
+                "points": 1,
+                "correct": [
+                    "diese_woche"
+                ]
+            },
+            "zustaendigkeit": {
+                "points": 1,
+                "correct": [
+                    "sg2"
+                ]
+            },
+            "schritt": {
+                "points": 1,
+                "correct": [
+                    "weiterleiten"
+                ]
+            }
+        },
+        "1-10": {
+            "klasse": {
+                "points": 1,
+                "correct": [
+                    "heute",
+                    "sofort"
+                ]
+            },
+            "zustaendigkeit": {
+                "points": 1,
+                "correct": [
+                    "sg3"
+                ]
+            },
+            "schritt": {
+                "points": 1,
+                "correct": [
+                    "selbst"
+                ]
+            }
+        },
+        "2-1": {
+            "entscheidung": {
+                "points": 3,
+                "correct": [
+                    "bewilligen"
+                ]
+            },
+            "nummer": {
+                "points": 2,
+                "type": "subset",
+                "correct": [
+                    "3"
+                ]
+            },
+            "unterlage": {
+                "points": 1,
+                "correct": [
+                    "anlage1"
+                ]
+            },
+            "betrag": {
+                "points": 5,
+                "correct": [
+                    "b1"
+                ]
+            }
+        },
+        "2-2": {
+            "entscheidung": {
+                "points": 3,
+                "correct": [
+                    "bewilligen"
+                ]
+            },
+            "nummer": {
+                "points": 2,
+                "type": "subset",
+                "correct": [
+                    "5",
+                    "4"
+                ]
+            },
+            "unterlage": {
+                "points": 1,
+                "correct": [
+                    "anlage2"
+                ]
+            },
+            "betrag": {
+                "points": 5,
+                "correct": [
+                    "b2"
+                ]
+            }
+        },
+        "2-3": {
+            "entscheidung": {
+                "points": 3,
+                "correct": [
+                    "ablehnen"
+                ]
+            },
+            "nummer": {
+                "points": 2,
+                "type": "subset",
+                "correct": [
+                    "6",
+                    "1"
+                ]
+            },
+            "unterlage": {
+                "points": 1,
+                "correct": [
+                    "antrag"
+                ]
+            }
+        },
+        "2-4": {
+            "entscheidung": {
+                "points": 3,
+                "correct": [
+                    "nachfordern"
+                ]
+            },
+            "nummer": {
+                "points": 2,
+                "type": "subset",
+                "correct": [
+                    "1"
+                ]
+            },
+            "unterlage": {
+                "points": 1,
+                "correct": [
+                    "fehlt"
+                ]
+            }
+        },
+        "2-5": {
+            "entscheidung": {
+                "points": 3,
+                "correct": [
+                    "ablehnen"
+                ]
+            },
+            "nummer": {
+                "points": 2,
+                "type": "subset",
+                "correct": [
+                    "2"
+                ]
+            },
+            "unterlage": {
+                "points": 1,
+                "correct": [
+                    "anlage1"
+                ]
+            }
+        },
+        "3-1": {
+            "auswahl": {
+                "points": 6,
+                "type": "multi",
+                "correct": [
+                    "a",
+                    "b",
+                    "d"
+                ],
+                "oneError": 3
+            }
+        },
+        "3-2": {
+            "auswahl": {
+                "points": 3,
+                "correct": [
+                    "d"
+                ]
+            }
+        },
+        "3-3": {
+            "auswahl": {
+                "points": 5,
+                "correct": [
+                    "g1"
+                ]
+            }
+        },
+        "3-4": {
+            "auswahl": {
+                "points": 5,
+                "correct": [
+                    "g2"
+                ]
+            }
+        },
+        "3-5": {
+            "auswahl": {
+                "points": 6,
+                "correct": [
+                    "b"
+                ]
+            }
+        }
+    }
+}

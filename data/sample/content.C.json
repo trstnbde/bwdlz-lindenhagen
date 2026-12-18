@@ -1,0 +1,691 @@
+{
+    "variant": "C",
+    "agency": "BwDLZ Lindenhagen",
+    "teil1": {
+        "intro": "**Teil 1: Postkorb (8 Minuten)**\n\nSie arbeiten als Sachbearbeitung im **Sg 3 Personal** des BwDLZ Lindenhagen. Es ist Montag, 08:00 Uhr. In Ihrem Posteingang liegen zehn Eingänge.\n\nLegen Sie für jeden Eingang fest:\n\n- **Klasse**: Wie dringend ist der Eingang?\n- **Zuständigkeit**: Welches Sachgebiet muss den Vorgang bearbeiten?\n- **Nächster Schritt**: Was ist jetzt zu tun?\n\nLinks wählen Sie den Eingang, in der Mitte lesen Sie die Nachricht und ordnen sie darunter ein. Maßgeblich ist der **Geschäftsverteilungsplan**. Sie finden ihn rechts im gelben Kasten „Bearbeitungshinweise“. Jedes Sachgebiet bezahlt die Rechnungen zu seinen eigenen Aufträgen selbst.\n\nJede Auswahl wird sofort gespeichert. Nach 8 Minuten geht es automatisch mit Teil 2 weiter. Sind alle Eingänge vollständig eingeordnet, können Sie mit „Teil 1 abschließen“ früher wechseln. Danach können Sie Teil 1 nicht mehr ändern.",
+        "example": {
+            "message": {
+                "from": "Oberregierungsrätin, Sg 3",
+                "subject": "Beispiel: Anmeldung zum Lehrgang „Tabellenkalkulation“",
+                "weekday": "Mo",
+                "received": "07:15",
+                "body": "Hallo,\n\nbitte melden Sie Frau Kaiser für den Lehrgang „Tabellenkalkulation“ im nächsten Monat an. Der Anmeldebogen liegt vollständig ausgefüllt bei. Anmeldeschluss ist am Freitag.\n\nDanke!",
+                "attachments": [
+                    {
+                        "name": "Anmeldebogen_Tabellenkalkulation.pdf",
+                        "pages": 1,
+                        "fields": [
+                            {
+                                "label": "Lehrgang",
+                                "value": "„Tabellenkalkulation“ im nächsten Monat"
+                            },
+                            {
+                                "label": "Teilnehmerin",
+                                "value": "Frau Kaiser"
+                            },
+                            {
+                                "label": "Anmeldebogen",
+                                "value": "vollständig ausgefüllt"
+                            },
+                            {
+                                "label": "Anmeldeschluss",
+                                "value": "Freitag"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "hint": "So wäre dieser Eingang richtig eingeordnet: **Diese Woche** (Anmeldeschluss Freitag), **Sg 3 Personal** (Lehrgänge sind Ihre Aufgabe) und **Selbst bearbeiten** (alle Unterlagen liegen vor). Probieren Sie die Auswahl ruhig aus – diese Beispielaufgabe wird nicht bewertet."
+        },
+        "gvp": "| Sg | Bezeichnung | Aufgaben |\n| --- | --- | --- |\n| Sg 1 | Ausrüstung | Beschaffung von Material, Bekleidung und IT-Ausstattung, Verträge mit Lieferanten, eigene Haushaltsmittel |\n| Sg 2 | Infrastruktur | Gebäude und Liegenschaft, Haustechnik, Reinigung, Raumvergabe, eigene Haushaltsmittel |\n| Sg 3 | Personal (Ihr Sg) | Personalgewinnung, Aus- und Fortbildung, Lehrgänge, Fahrkostenerstattung, eigene Haushaltsmittel |\n\n**Hinweis:** Das BwDLZ Lindenhagen ist frei erfunden. Die Sachgebiete (Sg) entsprechen nicht der tatsächlichen Organisation eines echten BwDLZ, sondern bilden die Hauptaufgaben der Wehrverwaltung ab.",
+        "messages": [
+            {
+                "id": "1-01",
+                "from": "Bildungszentrum Rheinland GmbH",
+                "subject": "Rechnung Nr. 2026-1184 – Lehrgangsgebühr",
+                "weekday": "Mo",
+                "received": "07:02",
+                "body": "Sehr geehrte Damen und Herren,\n\nfür die Teilnahme von zwei Beschäftigten Ihres Sg 3 am Lehrgang „Grundlagen des Personalwesens“ berechnen wir Ihnen eine Lehrgangsgebühr von **1.180,00 €**.\n\nBitte überweisen Sie den Betrag bis **morgen**. Die Rechnung finden Sie im Anhang.\n\nMit freundlichen Grüßen\nBildungszentrum Rheinland GmbH",
+                "attachments": [
+                    {
+                        "name": "Rechnung_2026-1184.pdf",
+                        "pages": 1,
+                        "fields": [
+                            {
+                                "label": "Rechnungsnummer",
+                                "value": "2026-1184"
+                            },
+                            {
+                                "label": "Rechnungssteller",
+                                "value": "Bildungszentrum Rheinland GmbH"
+                            },
+                            {
+                                "label": "Leistung",
+                                "value": "Lehrgang „Grundlagen des Personalwesens“, zwei Beschäftigte des Sg 3"
+                            },
+                            {
+                                "label": "Lehrgangsgebühr",
+                                "value": "1.180,00 €"
+                            },
+                            {
+                                "label": "Zahlbar bis",
+                                "value": "morgen"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": "1-02",
+                "from": "Leitung Sg 3 Personal",
+                "subject": "Übersicht Lehrgangsteilnahmen",
+                "weekday": "Mo",
+                "received": "07:20",
+                "body": "Guten Morgen,\n\nfür die Quartalsbesprechung benötige ich eine Übersicht aller Lehrgangsteilnahmen unserer Beschäftigten im laufenden Jahr (Name des Lehrgangs, Zeitraum, Kosten).\n\nBitte schicken Sie mir die Übersicht **bis Freitag**.\n\nViele Grüße"
+            },
+            {
+                "id": "1-03",
+                "from": "Regierungsinspektor, Sg 1 Ausrüstung",
+                "subject": "Antrag auf Fahrkostenerstattung",
+                "weekday": "Mo",
+                "received": "07:31",
+                "body": "Hallo,\n\nanbei mein Antrag auf Erstattung der Fahrkosten für den Lehrgang „Vergaberecht kompakt“ in Koblenz. Die Bahnfahrkarten habe ich beigefügt.\n\nDie Teilnahmebescheinigung habe ich leider noch nicht gefunden, ich hoffe, das geht trotzdem.\n\nGruß",
+                "attachments": [
+                    {
+                        "name": "Bahnfahrkarten.pdf",
+                        "pages": 1,
+                        "fields": [
+                            {
+                                "label": "Reisender",
+                                "value": "Regierungsinspektor, Sg 1 Ausrüstung"
+                            },
+                            {
+                                "label": "Anlass",
+                                "value": "Lehrgang „Vergaberecht kompakt“ in Koblenz"
+                            },
+                            {
+                                "label": "Belege",
+                                "value": "Bahnfahrkarten für Hin- und Rückfahrt"
+                            },
+                            {
+                                "label": "Teilnahmebescheinigung",
+                                "value": "nicht beigefügt"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": "1-04",
+                "from": "Lehrgangsbetreuung Schulungszentrum",
+                "subject": "Heizung im Schulungsraum 2 ausgefallen",
+                "weekday": "Mo",
+                "received": "07:44",
+                "body": "Hallo,\n\nim Schulungsraum 2 ist die Heizung ausgefallen, der Raum hat nur noch 13 °C. Dort beginnt **morgen um 08:00 Uhr** der Lehrgang „Arbeitszeitrecht“ mit 18 Teilnehmenden.\n\nKönnen Sie das bitte veranlassen?\n\nGruß"
+            },
+            {
+                "id": "1-05",
+                "from": "Leitung Sg 3 Personal",
+                "subject": "Bürostühle immer noch nicht geliefert",
+                "weekday": "Mo",
+                "received": "07:50",
+                "body": "Hallo,\n\ndie im September bestellten Bürostühle für unsere neuen Auszubildenden sind immer noch nicht da. Die Auszubildenden sitzen seit zwei Wochen auf Besprechungsstühlen.\n\nBitte sorgen Sie dafür, dass das zuständige Sachgebiet beim Lieferanten nachfasst und der Lieferant sich **heute noch** meldet.\n\nViele Grüße"
+            },
+            {
+                "id": "1-06",
+                "from": "Kantine Lindenhagen",
+                "subject": "Speiseplan und Newsletter KW 50",
+                "weekday": "Mo",
+                "received": "06:30",
+                "body": "Liebe Gäste,\n\ndiese Woche gibt es am Mittwoch Grünkohl und am Freitag Fischstäbchen. Unser Weihnachtsessen findet am 17.12. statt.\n\nGuten Appetit!\nIhr Kantinenteam"
+            },
+            {
+                "id": "1-07",
+                "from": "Bewerber Ausbildung 2027",
+                "subject": "Bitte um neuen Termin für mein Vorstellungsgespräch",
+                "weekday": "Mo",
+                "received": "07:12",
+                "body": "Sehr geehrte Damen und Herren,\n\nich bin für **morgen um 10:00 Uhr** zum Vorstellungsgespräch eingeladen. Leider wurde an meiner Schule kurzfristig eine Abschlussprüfung auf genau diese Zeit gelegt.\n\nKönnte ich einen anderen Termin bekommen? Eine Bescheinigung der Schule füge ich bei.\n\nMit freundlichen Grüßen"
+            },
+            {
+                "id": "1-08",
+                "from": "Lehrgangsteilnehmerin, Sg 2",
+                "subject": "Kein Dienstlaptop für den Online-Lehrgang",
+                "weekday": "Mo",
+                "received": "07:35",
+                "body": "Hallo,\n\nich nehme **nächste Woche** am Online-Lehrgang „Datenschutz im Personalwesen“ teil. Dafür brauche ich einen Dienstlaptop mit Kamera, den ich bisher nicht habe.\n\nWer kann mir einen Laptop zur Verfügung stellen?\n\nDanke und viele Grüße"
+            },
+            {
+                "id": "1-09",
+                "from": "Dozent, Fortbildung Führung",
+                "subject": "Größerer Raum für den Lehrgang im Januar",
+                "weekday": "Mo",
+                "received": "07:48",
+                "body": "Guten Tag,\n\nfür meinen Lehrgang „Führen im öffentlichen Dienst“ in drei Wochen haben sich 30 Personen angemeldet. Der gebuchte Raum hat aber nur 20 Plätze.\n\nKönnen Sie dafür sorgen, dass ein größerer Raum reserviert wird? Ich bräuchte bis Ende der Woche eine Rückmeldung.\n\nMit freundlichen Grüßen"
+            },
+            {
+                "id": "1-10",
+                "from": "Auszubildende, 2. Ausbildungsjahr",
+                "subject": "Anmeldung Fortbildung „Schriftverkehr“",
+                "weekday": "Mo",
+                "received": "07:58",
+                "body": "Hallo,\n\nich möchte mich für die interne Fortbildung „Schriftverkehr in der Verwaltung“ anmelden. Der vollständig ausgefüllte und von meiner Ausbilderin unterschriebene Anmeldebogen ist angehängt.\n\nAnmeldeschluss ist **heute um 16:00 Uhr**.\n\nVielen Dank!",
+                "attachments": [
+                    {
+                        "name": "Anmeldebogen_Schriftverkehr.pdf",
+                        "pages": 1,
+                        "fields": [
+                            {
+                                "label": "Fortbildung",
+                                "value": "„Schriftverkehr in der Verwaltung“ (intern)"
+                            },
+                            {
+                                "label": "Teilnehmerin",
+                                "value": "Auszubildende, 2. Ausbildungsjahr"
+                            },
+                            {
+                                "label": "Anmeldebogen",
+                                "value": "vollständig ausgefüllt"
+                            },
+                            {
+                                "label": "Unterschrift der Ausbilderin",
+                                "value": "vorhanden"
+                            },
+                            {
+                                "label": "Anmeldeschluss",
+                                "value": "heute, 16:00 Uhr"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "late": {
+            "id": "1-N",
+            "from": "Leitung Sg 3 Personal",
+            "subject": "Eilt: Übersicht Lehrgangsteilnahmen schon heute",
+            "weekday": "Mo",
+            "received": "08:05",
+            "body": "Hallo,\n\nich beziehe mich auf meine Nachricht „Übersicht Lehrgangsteilnahmen“ von heute 07:20. Die Quartalsbesprechung wurde auf **heute 14:00 Uhr** vorgezogen. Ich brauche die Übersicht der Lehrgangsteilnahmen deshalb schon **heute bis 13:00 Uhr**.\n\nDanke!"
+        },
+        "fields": {
+            "klasse": {
+                "label": "Klasse",
+                "fixedOrder": true,
+                "options": [
+                    {
+                        "value": "sofort",
+                        "label": "Sofort"
+                    },
+                    {
+                        "value": "heute",
+                        "label": "Heute"
+                    },
+                    {
+                        "value": "diese_woche",
+                        "label": "Diese Woche"
+                    },
+                    {
+                        "value": "ablegen",
+                        "label": "Nicht dringend (ablegen)"
+                    }
+                ]
+            },
+            "zustaendigkeit": {
+                "label": "Zuständigkeit",
+                "options": [
+                    {
+                        "value": "sg1",
+                        "label": "Sg 1 Ausrüstung"
+                    },
+                    {
+                        "value": "sg2",
+                        "label": "Sg 2 Infrastruktur"
+                    },
+                    {
+                        "value": "sg3",
+                        "label": "Sg 3 Personal (eigenes Sg)"
+                    },
+                    {
+                        "value": "keine",
+                        "label": "Keine Bearbeitung erforderlich"
+                    }
+                ]
+            },
+            "schritt": {
+                "label": "Nächster Schritt",
+                "options": [
+                    {
+                        "value": "selbst",
+                        "label": "Selbst bearbeiten"
+                    },
+                    {
+                        "value": "weiterleiten",
+                        "label": "An zuständiges Sg weiterleiten"
+                    },
+                    {
+                        "value": "unterlagen_anfordern",
+                        "label": "Unterlagen beim Absender anfordern"
+                    },
+                    {
+                        "value": "termin_verschieben",
+                        "label": "Termin verschieben und Beteiligte informieren"
+                    },
+                    {
+                        "value": "ablegen",
+                        "label": "Zur Kenntnis nehmen und ablegen"
+                    }
+                ]
+            }
+        }
+    },
+    "teil2": {
+        "intro": "**Teil 2: Antragsbearbeitung (9 Minuten)**\n\nIm Sg 3 Personal bearbeiten Sie Anträge auf **Erstattung von Fahrkosten zu Lehrgängen**. Grundlage ist die **Richtlinie** mit sechs nummerierten Regelungen. Sie finden sie rechts im gelben Kasten „Bearbeitungshinweise“.\n\nEntscheiden Sie für jeden der fünf Fälle:\n\n- **Entscheidung**: bewilligen, ablehnen oder Unterlagen nachfordern,\n- **Nummer der Richtlinie**, auf der Ihre Entscheidung beruht (mehrere Nummern möglich),\n- **ausschlaggebende Unterlage**: Antrag, Anlage 1, Anlage 2 oder „Erforderliche Unterlage fehlt“,\n- bei Fall 1 und Fall 2 zusätzlich den **Erstattungsbetrag**.\n\nLinks wählen Sie den Fall. Jeder Antrag ist als E-Mail eingegangen: Der Text der E-Mail ist der **Antrag**, die **Anlagen** öffnen Sie über die Reiter mit der Büroklammer. Darunter treffen Sie Ihre Entscheidung. Für die Beträge steht Ihnen rechts ein **Taschenrechner** zur Verfügung.\n\nJede Auswahl wird sofort gespeichert. Nach 9 Minuten geht es automatisch mit Teil 3 weiter. Sind alle Fälle vollständig entschieden, können Sie mit „Teil 2 abschließen“ früher wechseln. Danach können Sie Teil 2 nicht mehr ändern.",
+        "example": {
+            "title": "Beispielfall: Fahrkosten zum Lehrgang „Telefonkommunikation“",
+            "docs": {
+                "antrag": "**Antrag auf Erstattung von Fahrkosten**\n\nAntragsteller: Beschäftigter Sg 2\n\nLehrgang: „Telefonkommunikation“, dienstlich angeordnet\n\nLehrgangsende: vor zwei Wochen\n\nBeantragt: Bahnfahrt 2. Klasse, Hin- und Rückfahrt",
+                "anlage1": "**Anlage 1: Fahrkarten und Teilnahmebescheinigung**\n\n| Beleg | Betrag |\n| --- | --- |\n| Hinfahrt 2. Klasse | 38,00 € |\n| Rückfahrt 2. Klasse | 38,00 € |\n\nTeilnahmebescheinigung liegt vor."
+            },
+            "hint": "Richtig wäre hier: **Bewilligen** nach **Nr. 2** (erstattungsfähige Kosten), ausschlaggebende Unterlage **Anlage 1**. Erstattet würden 76,00 €; einen Betrag wählen Sie nur bei Fall 1 und Fall 2. Diese Beispielaufgabe wird nicht bewertet.",
+            "from": "Beschäftigter, Sg 2",
+            "received": "07:05"
+        },
+        "guideline": {
+            "title": "Richtlinie zur Erstattung von Fahrkosten zu Lehrgängen",
+            "sections": [
+                {
+                    "nr": 1,
+                    "title": "Voraussetzungen",
+                    "text": "Erstattet werden Fahrkosten zu **dienstlich angeordneten** Lehrgängen. Dem Antrag ist die **Teilnahmebescheinigung** des Lehrgangsträgers beizufügen."
+                },
+                {
+                    "nr": 2,
+                    "title": "Erstattungsfähige Kosten",
+                    "text": "Erstattet werden die Kosten der Bahnfahrt in der 2. Klasse für Hin- und Rückfahrt laut Fahrkarte. Taxi-, Park- und Verpflegungskosten werden **nicht** erstattet."
+                },
+                {
+                    "nr": 3,
+                    "title": "Höchstbetrag",
+                    "text": "Die Erstattung beträgt **höchstens 250,00 €** je Lehrgang."
+                },
+                {
+                    "nr": 4,
+                    "title": "Antragsfrist",
+                    "text": "Der Antrag ist **innerhalb von sechs Wochen** nach Ende des Lehrgangs zu stellen."
+                },
+                {
+                    "nr": 5,
+                    "title": "Ausnahme bei Fristversäumnis",
+                    "text": "Wurde die Frist **unverschuldet** versäumt, zum Beispiel wegen Krankheit, gilt der Antrag als fristgerecht, wenn ein **Nachweis** (etwa eine ärztliche Bescheinigung) vorliegt."
+                },
+                {
+                    "nr": 6,
+                    "title": "Ausschluss",
+                    "text": "Fahrkosten zu **privat veranlassten** Lehrgängen ohne dienstliche Anordnung werden nicht erstattet."
+                }
+            ]
+        },
+        "cases": [
+            {
+                "id": "2-1",
+                "title": "Fall 1: Lehrgang „Personalrecht“ in Berlin",
+                "from": "Beschäftigte, Sg 3",
+                "received": "07:12",
+                "docs": {
+                    "antrag": "**Antrag auf Erstattung von Fahrkosten**\n\nAntragstellerin: Beschäftigte Sg 3\n\nLehrgang: „Personalrecht“ in Berlin, dienstlich angeordnet\n\nLehrgangsende: vor drei Wochen\n\nBeantragt: Bahnfahrt 2. Klasse, Hin- und Rückfahrt",
+                    "anlage1": "**Anlage 1: Fahrkarten**\n\n| Beleg | Betrag |\n| --- | --- |\n| Hinfahrt 2. Klasse | 139,90 € |\n| Rückfahrt 2. Klasse | 139,90 € |\n| **Summe** | **279,80 €** |",
+                    "anlage2": "**Anlage 2: Teilnahmebescheinigung**\n\nDie Antragstellerin hat vollständig am Lehrgang „Personalrecht“ teilgenommen."
+                },
+                "amounts": {
+                    "label": "Erstattungsbetrag",
+                    "options": [
+                        {
+                            "value": "b1",
+                            "label": "250,00 €"
+                        },
+                        {
+                            "value": "b2",
+                            "label": "279,80 €"
+                        },
+                        {
+                            "value": "b3",
+                            "label": "139,90 €"
+                        },
+                        {
+                            "value": "b4",
+                            "label": "261,80 €"
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "2-2",
+                "title": "Fall 2: Lehrgang „Reisekostenrecht“ in Bonn",
+                "from": "Beschäftigter, Sg 1",
+                "received": "07:26",
+                "docs": {
+                    "antrag": "**Antrag auf Erstattung von Fahrkosten**\n\nAntragsteller: Beschäftigter Sg 1\n\nLehrgang: „Reisekostenrecht“ in Bonn, dienstlich angeordnet\n\nLehrgangsende: vor **neun Wochen**\n\nBeantragt: Bahnfahrt 2. Klasse, Hin- und Rückfahrt\n\nBemerkung: „Ich war nach dem Lehrgang lange krank, siehe Anlage 2.“",
+                    "anlage1": "**Anlage 1: Fahrkarten und Teilnahmebescheinigung**\n\n| Beleg | Betrag |\n| --- | --- |\n| Hinfahrt 2. Klasse | 71,30 € |\n| Rückfahrt 2. Klasse | 71,30 € |\n\nTeilnahmebescheinigung des Lehrgangsträgers liegt bei.",
+                    "anlage2": "**Anlage 2: Ärztliche Bescheinigung**\n\nDer Antragsteller war ab dem Tag nach Lehrgangsende **sieben Wochen arbeitsunfähig erkrankt**."
+                },
+                "amounts": {
+                    "label": "Erstattungsbetrag",
+                    "options": [
+                        {
+                            "value": "b1",
+                            "label": "0,00 €"
+                        },
+                        {
+                            "value": "b2",
+                            "label": "142,60 €"
+                        },
+                        {
+                            "value": "b3",
+                            "label": "71,30 €"
+                        },
+                        {
+                            "value": "b4",
+                            "label": "152,60 €"
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "2-3",
+                "title": "Fall 3: Sprachkurs „Englisch im Beruf“",
+                "from": "Beschäftigte, Sg 2",
+                "received": "07:38",
+                "docs": {
+                    "antrag": "**Antrag auf Erstattung von Fahrkosten**\n\nAntragstellerin: Beschäftigte Sg 2\n\nLehrgang: Abendkurs „Englisch im Beruf“ an der Volkshochschule\n\nDienstliche Anordnung: **nein**, „Ich habe mich privat angemeldet, weil mich das Thema interessiert.“\n\nLehrgangsende: vor einer Woche",
+                    "anlage1": "**Anlage 1: Fahrkarten**\n\n| Beleg | Betrag |\n| --- | --- |\n| 10 Fahrten Stadtbahn | 42,00 € |",
+                    "anlage2": "**Anlage 2: Teilnahmebescheinigung**\n\nDie Antragstellerin hat an allen zehn Abenden teilgenommen."
+                }
+            },
+            {
+                "id": "2-4",
+                "title": "Fall 4: Lehrgang „Vergaberecht kompakt“ in Koblenz",
+                "from": "Regierungsinspektor, Sg 1",
+                "received": "07:47",
+                "docs": {
+                    "antrag": "**Antrag auf Erstattung von Fahrkosten**\n\nAntragsteller: Regierungsinspektor, Sg 1\n\nLehrgang: „Vergaberecht kompakt“ in Koblenz, dienstlich angeordnet\n\nLehrgangsende: vor zwei Wochen\n\nBeantragt: Bahnfahrt 2. Klasse, Hin- und Rückfahrt",
+                    "anlage1": "**Anlage 1: Fahrkarten**\n\n| Beleg | Betrag |\n| --- | --- |\n| Hinfahrt 2. Klasse | 31,40 € |\n| Rückfahrt 2. Klasse | 31,40 € |\n\nWeitere Anlagen: keine."
+                }
+            },
+            {
+                "id": "2-5",
+                "title": "Fall 5: Lehrgang „Arbeitsschutz“ in Köln",
+                "from": "Beschäftigter, Sg 2",
+                "received": "07:55",
+                "docs": {
+                    "antrag": "**Antrag auf Erstattung von Fahrkosten**\n\nAntragsteller: Beschäftigter Sg 2\n\nLehrgang: „Arbeitsschutz“ in Köln, dienstlich angeordnet\n\nLehrgangsende: vor einer Woche\n\nBeantragt: Erstattung der Taxifahrten zwischen Bahnhof und Lehrgangsort",
+                    "anlage1": "**Anlage 1: Belege**\n\n| Beleg | Betrag |\n| --- | --- |\n| Taxi Bahnhof – Lehrgangsort | 23,50 € |\n| Taxi Lehrgangsort – Bahnhof | 21,80 € |",
+                    "anlage2": "**Anlage 2: Teilnahmebescheinigung**\n\nDer Antragsteller hat vollständig teilgenommen."
+                }
+            }
+        ],
+        "fields": {
+            "entscheidung": {
+                "label": "Entscheidung",
+                "options": [
+                    {
+                        "value": "bewilligen",
+                        "label": "Bewilligen"
+                    },
+                    {
+                        "value": "ablehnen",
+                        "label": "Ablehnen"
+                    },
+                    {
+                        "value": "nachfordern",
+                        "label": "Unterlagen nachfordern"
+                    }
+                ]
+            },
+            "nummer": {
+                "label": "Maßgebliche Nummer der Richtlinie",
+                "fixedOrder": true,
+                "options": [
+                    {
+                        "value": "1",
+                        "label": "Nr. 1"
+                    },
+                    {
+                        "value": "2",
+                        "label": "Nr. 2"
+                    },
+                    {
+                        "value": "3",
+                        "label": "Nr. 3"
+                    },
+                    {
+                        "value": "4",
+                        "label": "Nr. 4"
+                    },
+                    {
+                        "value": "5",
+                        "label": "Nr. 5"
+                    },
+                    {
+                        "value": "6",
+                        "label": "Nr. 6"
+                    }
+                ]
+            },
+            "unterlage": {
+                "label": "Ausschlaggebende Unterlage",
+                "options": [
+                    {
+                        "value": "antrag",
+                        "label": "Antrag"
+                    },
+                    {
+                        "value": "anlage1",
+                        "label": "Anlage 1"
+                    },
+                    {
+                        "value": "anlage2",
+                        "label": "Anlage 2"
+                    },
+                    {
+                        "value": "fehlt",
+                        "label": "Erforderliche Unterlage fehlt"
+                    }
+                ]
+            }
+        }
+    },
+    "teil3": {
+        "intro": "**Teil 3: Angebotsvergleich (7 Minuten)**\n\nSg 1 Ausrüstung beschafft **12 Headsets** für die Videointerviews der Personalgewinnung und bittet Sie um Zuarbeit: Bereiten Sie den Angebotsvergleich vor.\n\nMaßgeblich ist die **Beschaffungsrichtlinie**. Sie finden sie rechts im gelben Kasten „Bearbeitungshinweise“. Die **vier Angebote** öffnen Sie in der Mitte über die Reiter „Angebot A“ bis „Angebot D“.\n\nBeantworten Sie **fünf Fragen**: Links wählen Sie die Frage, in der Mitte unter den Angeboten wählen Sie Ihre Antwort. Bei Frage 1 sind mehrere Antworten möglich.\n\nRechts steht ein **Taschenrechner**. Sie bedienen ihn mit der Maus oder der Tastatur; Dezimalstellen trennen Sie mit Komma, mit der Taste % rechnen Sie Prozentwerte.\n\nJede Auswahl wird sofort gespeichert. Nach 7 Minuten endet die Übung automatisch. Sind alle Fragen beantwortet, können Sie mit „Teil 3 abschließen“ früher beenden.",
+        "example": {
+            "text": "Beispiel: Ein Anbieter verlangt 12 × 25,00 € zuzüglich 9,90 € Versand. Wie hoch ist der Gesamtpreis?",
+            "options": [
+                {
+                    "value": "e1",
+                    "label": "300,00 €"
+                },
+                {
+                    "value": "e2",
+                    "label": "309,90 €"
+                },
+                {
+                    "value": "e3",
+                    "label": "318,80 €"
+                }
+            ],
+            "hint": "Richtig: **309,90 €** (12 × 25 = 300,00 €, plus 9,90 € Versand). Rechnen Sie es mit dem Taschenrechner nach. Diese Beispielaufgabe wird nicht bewertet."
+        },
+        "brief": "**Beschaffungsrichtlinie von Sg 1 für 12 Headsets**\n\n- Lieferung **spätestens 10 Arbeitstage** nach Auftrag.\n- Zuschlag auf das Angebot mit dem **niedrigsten Gesamtpreis einschließlich Versand**.\n- Angebote, die **nach Fristende** eingegangen sind, bleiben unberücksichtigt.",
+        "offers": {
+            "columns": [
+                {
+                    "key": "angebot",
+                    "label": "Angebot"
+                },
+                {
+                    "key": "preis",
+                    "label": "Stückpreis"
+                },
+                {
+                    "key": "konditionen",
+                    "label": "Konditionen"
+                },
+                {
+                    "key": "lieferzeit",
+                    "label": "Lieferzeit"
+                },
+                {
+                    "key": "eingang",
+                    "label": "Eingang"
+                }
+            ],
+            "rows": [
+                {
+                    "angebot": "A",
+                    "preis": "38,50 €",
+                    "konditionen": "Versand 9,90 €",
+                    "lieferzeit": "5 Arbeitstage",
+                    "eingang": "fristgerecht"
+                },
+                {
+                    "angebot": "B",
+                    "preis": "41,00 €",
+                    "konditionen": "10 % Rabatt ab 10 Stück; Versand 9,90 €, frei ab 300 € Bestellwert",
+                    "lieferzeit": "8 Arbeitstage",
+                    "eingang": "fristgerecht"
+                },
+                {
+                    "angebot": "C",
+                    "preis": "34,00 €",
+                    "konditionen": "Versand 24,00 €",
+                    "lieferzeit": "14 Arbeitstage",
+                    "eingang": "fristgerecht"
+                },
+                {
+                    "angebot": "D",
+                    "preis": "33,00 €",
+                    "konditionen": "Versand inklusive",
+                    "lieferzeit": "7 Arbeitstage",
+                    "eingang": "nach Fristende"
+                }
+            ]
+        },
+        "questions": [
+            {
+                "id": "3-1",
+                "type": "multi",
+                "text": "Welche Angebote halten die vorgegebene Lieferzeit ein? (Mehrfachauswahl)",
+                "options": [
+                    {
+                        "value": "a",
+                        "label": "Angebot A"
+                    },
+                    {
+                        "value": "b",
+                        "label": "Angebot B"
+                    },
+                    {
+                        "value": "c",
+                        "label": "Angebot C"
+                    },
+                    {
+                        "value": "d",
+                        "label": "Angebot D"
+                    }
+                ]
+            },
+            {
+                "id": "3-2",
+                "type": "single",
+                "text": "Welches Angebot bleibt wegen verspäteten Eingangs unberücksichtigt?",
+                "options": [
+                    {
+                        "value": "a",
+                        "label": "Angebot A"
+                    },
+                    {
+                        "value": "b",
+                        "label": "Angebot B"
+                    },
+                    {
+                        "value": "c",
+                        "label": "Angebot C"
+                    },
+                    {
+                        "value": "d",
+                        "label": "Angebot D"
+                    }
+                ]
+            },
+            {
+                "id": "3-3",
+                "type": "single",
+                "text": "Wie hoch ist der Gesamtpreis von Angebot B für 12 Headsets?",
+                "options": [
+                    {
+                        "value": "g1",
+                        "label": "442,80 €"
+                    },
+                    {
+                        "value": "g2",
+                        "label": "452,70 €"
+                    },
+                    {
+                        "value": "g3",
+                        "label": "492,00 €"
+                    },
+                    {
+                        "value": "g4",
+                        "label": "501,90 €"
+                    }
+                ]
+            },
+            {
+                "id": "3-4",
+                "type": "single",
+                "text": "Wie hoch ist der Gesamtpreis von Angebot A für 12 Headsets?",
+                "options": [
+                    {
+                        "value": "g1",
+                        "label": "462,00 €"
+                    },
+                    {
+                        "value": "g2",
+                        "label": "471,90 €"
+                    },
+                    {
+                        "value": "g3",
+                        "label": "481,80 €"
+                    },
+                    {
+                        "value": "g4",
+                        "label": "423,50 €"
+                    }
+                ]
+            },
+            {
+                "id": "3-5",
+                "type": "single",
+                "text": "Welches Angebot erhält den Zuschlag?",
+                "options": [
+                    {
+                        "value": "a",
+                        "label": "Angebot A"
+                    },
+                    {
+                        "value": "b",
+                        "label": "Angebot B"
+                    },
+                    {
+                        "value": "c",
+                        "label": "Angebot C"
+                    },
+                    {
+                        "value": "d",
+                        "label": "Angebot D"
+                    }
+                ]
+            }
+        ]
+    }
+}

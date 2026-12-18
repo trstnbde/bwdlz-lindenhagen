@@ -1,0 +1,974 @@
+{
+  "shuffle": [
+    {
+      "seed": 0,
+      "n": 1,
+      "result": [
+        "x0"
+      ]
+    },
+    {
+      "seed": 0,
+      "n": 2,
+      "result": [
+        "x1",
+        "x0"
+      ]
+    },
+    {
+      "seed": 0,
+      "n": 5,
+      "result": [
+        "x4",
+        "x2",
+        "x3",
+        "x0",
+        "x1"
+      ],
+      "raw": [
+        1144304738,
+        1416247,
+        958946056,
+        627933444,
+        2007157716
+      ]
+    },
+    {
+      "seed": 0,
+      "n": 6,
+      "result": [
+        "x5",
+        "x2",
+        "x3",
+        "x4",
+        "x0",
+        "x1"
+      ]
+    },
+    {
+      "seed": 0,
+      "n": 10,
+      "result": [
+        "x3",
+        "x8",
+        "x6",
+        "x4",
+        "x5",
+        "x9",
+        "x7",
+        "x1",
+        "x0",
+        "x2"
+      ]
+    },
+    {
+      "seed": 1,
+      "n": 1,
+      "result": [
+        "x0"
+      ]
+    },
+    {
+      "seed": 1,
+      "n": 2,
+      "result": [
+        "x0",
+        "x1"
+      ]
+    },
+    {
+      "seed": 1,
+      "n": 5,
+      "result": [
+        "x4",
+        "x2",
+        "x1",
+        "x0",
+        "x3"
+      ],
+      "raw": [
+        2693262067,
+        11749833,
+        2265367787,
+        4213581821,
+        4159151403
+      ]
+    },
+    {
+      "seed": 1,
+      "n": 6,
+      "result": [
+        "x4",
+        "x1",
+        "x5",
+        "x2",
+        "x0",
+        "x3"
+      ]
+    },
+    {
+      "seed": 1,
+      "n": 10,
+      "result": [
+        "x7",
+        "x8",
+        "x3",
+        "x2",
+        "x1",
+        "x5",
+        "x9",
+        "x4",
+        "x0",
+        "x6"
+      ]
+    },
+    {
+      "seed": 42,
+      "n": 1,
+      "result": [
+        "x0"
+      ]
+    },
+    {
+      "seed": 42,
+      "n": 2,
+      "result": [
+        "x0",
+        "x1"
+      ]
+    },
+    {
+      "seed": 42,
+      "n": 5,
+      "result": [
+        "x0",
+        "x4",
+        "x2",
+        "x1",
+        "x3"
+      ],
+      "raw": [
+        2581720956,
+        1925393290,
+        3661312704,
+        2876485805,
+        750819978
+      ]
+    },
+    {
+      "seed": 42,
+      "n": 6,
+      "result": [
+        "x1",
+        "x0",
+        "x4",
+        "x5",
+        "x2",
+        "x3"
+      ]
+    },
+    {
+      "seed": 42,
+      "n": 10,
+      "result": [
+        "x0",
+        "x7",
+        "x3",
+        "x5",
+        "x2",
+        "x1",
+        "x8",
+        "x9",
+        "x4",
+        "x6"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "n": 1,
+      "result": [
+        "x0"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "n": 2,
+      "result": [
+        "x1",
+        "x0"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "n": 5,
+      "result": [
+        "x4",
+        "x0",
+        "x2",
+        "x3",
+        "x1"
+      ],
+      "raw": [
+        1107202814,
+        4169434471,
+        3372958138,
+        885470128,
+        1301683845
+      ]
+    },
+    {
+      "seed": 123456789,
+      "n": 6,
+      "result": [
+        "x5",
+        "x2",
+        "x0",
+        "x3",
+        "x4",
+        "x1"
+      ]
+    },
+    {
+      "seed": 123456789,
+      "n": 10,
+      "result": [
+        "x5",
+        "x9",
+        "x0",
+        "x4",
+        "x3",
+        "x7",
+        "x1",
+        "x6",
+        "x8",
+        "x2"
+      ]
+    },
+    {
+      "seed": 2147483647,
+      "n": 1,
+      "result": [
+        "x0"
+      ]
+    },
+    {
+      "seed": 2147483647,
+      "n": 2,
+      "result": [
+        "x1",
+        "x0"
+      ]
+    },
+    {
+      "seed": 2147483647,
+      "n": 5,
+      "result": [
+        "x4",
+        "x3",
+        "x1",
+        "x0",
+        "x2"
+      ],
+      "raw": [
+        1842962257,
+        546041740,
+        1654754255,
+        1702490205,
+        513796057
+      ]
+    },
+    {
+      "seed": 2147483647,
+      "n": 6,
+      "result": [
+        "x5",
+        "x4",
+        "x3",
+        "x1",
+        "x0",
+        "x2"
+      ]
+    },
+    {
+      "seed": 2147483647,
+      "n": 10,
+      "result": [
+        "x8",
+        "x5",
+        "x7",
+        "x6",
+        "x9",
+        "x0",
+        "x2",
+        "x3",
+        "x1",
+        "x4"
+      ]
+    },
+    {
+      "seed": 2147483648,
+      "n": 1,
+      "result": [
+        "x0"
+      ]
+    },
+    {
+      "seed": 2147483648,
+      "n": 2,
+      "result": [
+        "x0",
+        "x1"
+      ]
+    },
+    {
+      "seed": 2147483648,
+      "n": 5,
+      "result": [
+        "x0",
+        "x3",
+        "x2",
+        "x1",
+        "x4"
+      ],
+      "raw": [
+        3524353788,
+        1924613307,
+        3365584844,
+        2199219949,
+        3602660773
+      ]
+    },
+    {
+      "seed": 2147483648,
+      "n": 6,
+      "result": [
+        "x0",
+        "x5",
+        "x1",
+        "x3",
+        "x2",
+        "x4"
+      ]
+    },
+    {
+      "seed": 2147483648,
+      "n": 10,
+      "result": [
+        "x0",
+        "x1",
+        "x9",
+        "x7",
+        "x2",
+        "x5",
+        "x3",
+        "x6",
+        "x4",
+        "x8"
+      ]
+    },
+    {
+      "seed": 4294967295,
+      "n": 1,
+      "result": [
+        "x0"
+      ]
+    },
+    {
+      "seed": 4294967295,
+      "n": 2,
+      "result": [
+        "x0",
+        "x1"
+      ]
+    },
+    {
+      "seed": 4294967295,
+      "n": 5,
+      "result": [
+        "x3",
+        "x1",
+        "x2",
+        "x0",
+        "x4"
+      ],
+      "raw": [
+        3850105811,
+        813802916,
+        3073704848,
+        4054706436,
+        3630262831
+      ]
+    },
+    {
+      "seed": 4294967295,
+      "n": 6,
+      "result": [
+        "x4",
+        "x1",
+        "x3",
+        "x2",
+        "x0",
+        "x5"
+      ]
+    },
+    {
+      "seed": 4294967295,
+      "n": 10,
+      "result": [
+        "x3",
+        "x0",
+        "x9",
+        "x4",
+        "x2",
+        "x7",
+        "x6",
+        "x5",
+        "x1",
+        "x8"
+      ]
+    },
+    {
+      "seed": 3735928559,
+      "n": 1,
+      "result": [
+        "x0"
+      ]
+    },
+    {
+      "seed": 3735928559,
+      "n": 2,
+      "result": [
+        "x0",
+        "x1"
+      ]
+    },
+    {
+      "seed": 3735928559,
+      "n": 5,
+      "result": [
+        "x3",
+        "x0",
+        "x2",
+        "x1",
+        "x4"
+      ],
+      "raw": [
+        4043151706,
+        1147597007,
+        3315858022,
+        1538288752,
+        2042435954
+      ]
+    },
+    {
+      "seed": 3735928559,
+      "n": 6,
+      "result": [
+        "x2",
+        "x0",
+        "x4",
+        "x3",
+        "x1",
+        "x5"
+      ]
+    },
+    {
+      "seed": 3735928559,
+      "n": 10,
+      "result": [
+        "x1",
+        "x5",
+        "x3",
+        "x0",
+        "x4",
+        "x7",
+        "x8",
+        "x6",
+        "x2",
+        "x9"
+      ]
+    }
+  ],
+  "subSeeds": [
+    {
+      "seed": 0,
+      "label": "P",
+      "fnv": 3574337935,
+      "sub": 3574337935
+    },
+    {
+      "seed": 0,
+      "label": "F",
+      "fnv": 3272340793,
+      "sub": 3272340793
+    },
+    {
+      "seed": 0,
+      "label": "P1.klasse",
+      "fnv": 2774892571,
+      "sub": 2774892571
+    },
+    {
+      "seed": 0,
+      "label": "V1.auswahl",
+      "fnv": 3574348881,
+      "sub": 3574348881
+    },
+    {
+      "seed": 0,
+      "label": "Ä-Ümlaut",
+      "fnv": 4102225623,
+      "sub": 4102225623
+    },
+    {
+      "seed": 1,
+      "label": "P",
+      "fnv": 3574337935,
+      "sub": 3574337934
+    },
+    {
+      "seed": 1,
+      "label": "F",
+      "fnv": 3272340793,
+      "sub": 3272340792
+    },
+    {
+      "seed": 1,
+      "label": "P1.klasse",
+      "fnv": 2774892571,
+      "sub": 2774892570
+    },
+    {
+      "seed": 1,
+      "label": "V1.auswahl",
+      "fnv": 3574348881,
+      "sub": 3574348880
+    },
+    {
+      "seed": 1,
+      "label": "Ä-Ümlaut",
+      "fnv": 4102225623,
+      "sub": 4102225622
+    },
+    {
+      "seed": 42,
+      "label": "P",
+      "fnv": 3574337935,
+      "sub": 3574337957
+    },
+    {
+      "seed": 42,
+      "label": "F",
+      "fnv": 3272340793,
+      "sub": 3272340755
+    },
+    {
+      "seed": 42,
+      "label": "P1.klasse",
+      "fnv": 2774892571,
+      "sub": 2774892593
+    },
+    {
+      "seed": 42,
+      "label": "V1.auswahl",
+      "fnv": 3574348881,
+      "sub": 3574348923
+    },
+    {
+      "seed": 42,
+      "label": "Ä-Ümlaut",
+      "fnv": 4102225623,
+      "sub": 4102225661
+    },
+    {
+      "seed": 123456789,
+      "label": "P",
+      "fnv": 3574337935,
+      "sub": 3528973466
+    },
+    {
+      "seed": 123456789,
+      "label": "F",
+      "fnv": 3272340793,
+      "sub": 3293591596
+    },
+    {
+      "seed": 123456789,
+      "label": "P1.klasse",
+      "fnv": 2774892571,
+      "sub": 2721991950
+    },
+    {
+      "seed": 123456789,
+      "label": "V1.auswahl",
+      "fnv": 3574348881,
+      "sub": 3528978756
+    },
+    {
+      "seed": 123456789,
+      "label": "Ä-Ümlaut",
+      "fnv": 4102225623,
+      "sub": 4091098050
+    },
+    {
+      "seed": 2147483647,
+      "label": "P",
+      "fnv": 3574337935,
+      "sub": 2868113008
+    },
+    {
+      "seed": 2147483647,
+      "label": "F",
+      "fnv": 3272340793,
+      "sub": 3170110150
+    },
+    {
+      "seed": 2147483647,
+      "label": "P1.klasse",
+      "fnv": 2774892571,
+      "sub": 3667558372
+    },
+    {
+      "seed": 2147483647,
+      "label": "V1.auswahl",
+      "fnv": 3574348881,
+      "sub": 2868102062
+    },
+    {
+      "seed": 2147483647,
+      "label": "Ä-Ümlaut",
+      "fnv": 4102225623,
+      "sub": 2340225320
+    },
+    {
+      "seed": 2147483648,
+      "label": "P",
+      "fnv": 3574337935,
+      "sub": 1426854287
+    },
+    {
+      "seed": 2147483648,
+      "label": "F",
+      "fnv": 3272340793,
+      "sub": 1124857145
+    },
+    {
+      "seed": 2147483648,
+      "label": "P1.klasse",
+      "fnv": 2774892571,
+      "sub": 627408923
+    },
+    {
+      "seed": 2147483648,
+      "label": "V1.auswahl",
+      "fnv": 3574348881,
+      "sub": 1426865233
+    },
+    {
+      "seed": 2147483648,
+      "label": "Ä-Ümlaut",
+      "fnv": 4102225623,
+      "sub": 1954741975
+    },
+    {
+      "seed": 4294967295,
+      "label": "P",
+      "fnv": 3574337935,
+      "sub": 720629360
+    },
+    {
+      "seed": 4294967295,
+      "label": "F",
+      "fnv": 3272340793,
+      "sub": 1022626502
+    },
+    {
+      "seed": 4294967295,
+      "label": "P1.klasse",
+      "fnv": 2774892571,
+      "sub": 1520074724
+    },
+    {
+      "seed": 4294967295,
+      "label": "V1.auswahl",
+      "fnv": 3574348881,
+      "sub": 720618414
+    },
+    {
+      "seed": 4294967295,
+      "label": "Ä-Ümlaut",
+      "fnv": 4102225623,
+      "sub": 192741672
+    },
+    {
+      "seed": 3735928559,
+      "label": "P",
+      "fnv": 3574337935,
+      "sub": 195145568
+    },
+    {
+      "seed": 3735928559,
+      "label": "F",
+      "fnv": 3272340793,
+      "sub": 497437654
+    },
+    {
+      "seed": 3735928559,
+      "label": "P1.klasse",
+      "fnv": 2774892571,
+      "sub": 2076720884
+    },
+    {
+      "seed": 3735928559,
+      "label": "V1.auswahl",
+      "fnv": 3574348881,
+      "sub": 195134142
+    },
+    {
+      "seed": 3735928559,
+      "label": "Ä-Ümlaut",
+      "fnv": 4102225623,
+      "sub": 707739704
+    }
+  ],
+  "hash": [
+    {
+      "answers": {},
+      "json": "{\"1-01\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-02\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-03\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-04\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-05\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-06\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-07\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-08\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-09\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-10\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"2-1\":{\"betrag\":null,\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"2-2\":{\"betrag\":null,\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"2-3\":{\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"2-4\":{\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"2-5\":{\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"3-1\":{\"auswahl\":null},\"3-2\":{\"auswahl\":null},\"3-3\":{\"auswahl\":null},\"3-4\":{\"auswahl\":null},\"3-5\":{\"auswahl\":null}}",
+      "sha256": "2aa6cb5d20b38e310e9c060573d0daf10e44c51bbf75af367f1af1c1035f152f"
+    },
+    {
+      "answers": {
+        "1-01": {
+          "klasse": "heute",
+          "zustaendigkeit": "sg1"
+        },
+        "3-1": {
+          "auswahl": [
+            "d",
+            "a",
+            "a"
+          ]
+        },
+        "2-1": {
+          "betrag": "b2"
+        }
+      },
+      "json": "{\"1-01\":{\"klasse\":\"heute\",\"schritt\":null,\"zustaendigkeit\":\"sg1\"},\"1-02\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-03\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-04\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-05\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-06\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-07\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-08\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-09\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-10\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"2-1\":{\"betrag\":\"b2\",\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"2-2\":{\"betrag\":null,\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"2-3\":{\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"2-4\":{\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"2-5\":{\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"3-1\":{\"auswahl\":[\"a\",\"d\"]},\"3-2\":{\"auswahl\":null},\"3-3\":{\"auswahl\":null},\"3-4\":{\"auswahl\":null},\"3-5\":{\"auswahl\":null}}",
+      "sha256": "bb83b15848ef28186e612f40e83a1140dd1547b0abd932e83e52f88dbce1c9d6"
+    },
+    {
+      "answers": {
+        "1-SNAP": {
+          "1-02": "diese_woche"
+        },
+        "1-02": {
+          "klasse": "heute"
+        },
+        "3-1": {
+          "auswahl": []
+        },
+        "3-2": {
+          "auswahl": ""
+        }
+      },
+      "json": "{\"1-01\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-02\":{\"klasse\":\"heute\",\"schritt\":null,\"zustaendigkeit\":null},\"1-03\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-04\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-05\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-06\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-07\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-08\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-09\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-10\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"2-1\":{\"betrag\":null,\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"2-2\":{\"betrag\":null,\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"2-3\":{\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"2-4\":{\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"2-5\":{\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"3-1\":{\"auswahl\":null},\"3-2\":{\"auswahl\":null},\"3-3\":{\"auswahl\":null},\"3-4\":{\"auswahl\":null},\"3-5\":{\"auswahl\":null}}",
+      "sha256": "0c428b49ad83726a682a070b0c6c3ae24fc10722b0b23fc7da2b461cfa9fdf4b"
+    },
+    {
+      "answers": {
+        "2-2": {
+          "nummer": "5",
+          "entscheidung": "bewilligen",
+          "unterlage": "anlage2"
+        },
+        "3-1": {
+          "auswahl": [
+            "ä",
+            "z",
+            "a"
+          ]
+        }
+      },
+      "json": "{\"1-01\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-02\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-03\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-04\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-05\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-06\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-07\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-08\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-09\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-10\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"2-1\":{\"betrag\":null,\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"2-2\":{\"betrag\":null,\"entscheidung\":\"bewilligen\",\"nummer\":\"5\",\"unterlage\":\"anlage2\"},\"2-3\":{\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"2-4\":{\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"2-5\":{\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"3-1\":{\"auswahl\":[\"a\",\"z\",\"ä\"]},\"3-2\":{\"auswahl\":null},\"3-3\":{\"auswahl\":null},\"3-4\":{\"auswahl\":null},\"3-5\":{\"auswahl\":null}}",
+      "sha256": "ae8facb862a224d7b6d9a381eb44a33ccc95a0ce1590ca909eedddc7502c78c5"
+    },
+    {
+      "answers": {
+        "2-2": {
+          "nummer": [
+            "5",
+            "4"
+          ]
+        },
+        "2-3": {
+          "nummer": [
+            "6"
+          ]
+        }
+      },
+      "json": "{\"1-01\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-02\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-03\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-04\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-05\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-06\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-07\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-08\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-09\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"1-10\":{\"klasse\":null,\"schritt\":null,\"zustaendigkeit\":null},\"2-1\":{\"betrag\":null,\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"2-2\":{\"betrag\":null,\"entscheidung\":null,\"nummer\":[\"4\",\"5\"],\"unterlage\":null},\"2-3\":{\"entscheidung\":null,\"nummer\":[\"6\"],\"unterlage\":null},\"2-4\":{\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"2-5\":{\"entscheidung\":null,\"nummer\":null,\"unterlage\":null},\"3-1\":{\"auswahl\":null},\"3-2\":{\"auswahl\":null},\"3-3\":{\"auswahl\":null},\"3-4\":{\"auswahl\":null},\"3-5\":{\"auswahl\":null}}",
+      "sha256": "580e244ad6195679cfadbb701952ca72c09699bc80632b9825f4665e0d2d538b"
+    }
+  ],
+  "handCodes": [
+    {
+      "variant": "A",
+      "code": "999",
+      "answers": {},
+      "text": "3ZtZb-63W9f-n2W4K-TeoRU-VXm83-kt2FU"
+    },
+    {
+      "variant": "B",
+      "code": "471",
+      "answers": {
+        "1-01": {
+          "klasse": "heute",
+          "zustaendigkeit": "sg3",
+          "schritt": "selbst"
+        },
+        "2-2": {
+          "nummer": [
+            "4",
+            "5"
+          ],
+          "betrag": "b2"
+        },
+        "3-1": {
+          "auswahl": [
+            "a",
+            "b",
+            "d"
+          ]
+        },
+        "3-3": {
+          "auswahl": "g1"
+        }
+      },
+      "text": "3kQEn-NLdqs-qtsMQ-ikP8E-koB3t-Mw3jB"
+    },
+    {
+      "variant": "C",
+      "code": "000",
+      "answers": {
+        "1-01": {
+          "klasse": "sofort",
+          "zustaendigkeit": "sg3",
+          "schritt": "selbst"
+        },
+        "1-02": {
+          "klasse": null,
+          "zustaendigkeit": null,
+          "schritt": null
+        },
+        "1-03": {
+          "klasse": null,
+          "zustaendigkeit": null,
+          "schritt": null
+        },
+        "1-04": {
+          "klasse": null,
+          "zustaendigkeit": null,
+          "schritt": null
+        },
+        "1-05": {
+          "klasse": null,
+          "zustaendigkeit": null,
+          "schritt": null
+        },
+        "1-06": {
+          "klasse": "ablegen",
+          "zustaendigkeit": "keine",
+          "schritt": "ablegen"
+        },
+        "1-07": {
+          "klasse": null,
+          "zustaendigkeit": null,
+          "schritt": null
+        },
+        "1-08": {
+          "klasse": null,
+          "zustaendigkeit": null,
+          "schritt": null
+        },
+        "1-09": {
+          "klasse": null,
+          "zustaendigkeit": null,
+          "schritt": null
+        },
+        "1-10": {
+          "klasse": "heute",
+          "zustaendigkeit": "sg3",
+          "schritt": "termin_verschieben"
+        },
+        "2-1": {
+          "entscheidung": "bewilligen",
+          "nummer": [
+            "3"
+          ],
+          "unterlage": "anlage1",
+          "betrag": "b1"
+        },
+        "2-2": {
+          "entscheidung": "nachfordern",
+          "nummer": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "unterlage": "fehlt",
+          "betrag": "b4"
+        },
+        "2-3": {
+          "entscheidung": null,
+          "nummer": null,
+          "unterlage": null
+        },
+        "2-4": {
+          "entscheidung": null,
+          "nummer": null,
+          "unterlage": null
+        },
+        "2-5": {
+          "entscheidung": null,
+          "nummer": null,
+          "unterlage": null
+        },
+        "3-1": {
+          "auswahl": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ]
+        },
+        "3-2": {
+          "auswahl": null
+        },
+        "3-3": {
+          "auswahl": "g4"
+        },
+        "3-4": {
+          "auswahl": null
+        },
+        "3-5": {
+          "auswahl": "d"
+        }
+      },
+      "text": "3xACq-goDe7-FbJhV-6rszu-JiQCR-f8imM"
+    },
+    {
+      "variant": "A",
+      "code": "358",
+      "answers": {
+        "2-3": {
+          "nummer": "6"
+        }
+      },
+      "text": "3KeSq-g5RBc-wXV9r-ZExML-eG8u5-dtKJE"
+    }
+  ]
+}
