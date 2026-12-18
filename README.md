@@ -112,7 +112,6 @@ php -d extension=zip tools/build-release.php   # Release-Paket nach dist/
 
 Architektur: eigener schlanker PHP-Front-Controller (ohne Framework), MariaDB über PDO, PWA in
 Vanilla JavaScript als ES-Module ohne Build-Schritt, Service Worker, PDF mit pdf-lib im Browser.
-Leitfaden für Beiträge und Konventionen: [CLAUDE.md](CLAUDE.md).
 
 ## Sicherheit
 

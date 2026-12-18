@@ -111,7 +111,7 @@ php -d extension=zip tools/build-release.php   # release package into dist/
 
 Architecture: small own PHP front controller (no framework), MariaDB via PDO, PWA in vanilla
 JavaScript ES modules without a build step, service worker, PDF generated in the browser with
-pdf-lib. Contribution guide and conventions (German): [CLAUDE.md](CLAUDE.md).
+pdf-lib.
 
 ## Security
 
