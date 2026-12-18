@@ -1,0 +1,16 @@
+{
+  "name": "bwdlz-lindenhagen-e2e",
+  "private": true,
+  "version": "1.0.0",
+  "description": "E2E tests (Playwright, local only). Not needed on the server.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "e2e": "playwright test",
+    "unit": "node --test e2e/unit/vectors.test.mjs e2e/unit/calculator.test.mjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "@playwright/test": "^1.49.0"
+  }
+}

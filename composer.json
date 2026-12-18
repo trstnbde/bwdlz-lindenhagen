@@ -1,0 +1,31 @@
+{
+    "name": "trstnbde/bwdlz-lindenhagen",
+    "description": "BwDLZ Lindenhagen – praktische Übung (PWA und Admin-Backend) für das Auswahlverfahren VFA",
+    "type": "project",
+    "license": "MIT",
+    "homepage": "https://github.com/trstnbde/bwdlz-lindenhagen",
+    "support": {"source": "https://github.com/trstnbde/bwdlz-lindenhagen", "issues": "https://github.com/trstnbde/bwdlz-lindenhagen/issues"},
+    "authors": [{"name": "Torsten B.", "homepage": "https://github.com/trstnbde"}],
+    "require": {
+        "php": ">=8.2",
+        "ext-pdo": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*",
+        "ext-openssl": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5",
+        "phpstan/phpstan": "^2.1",
+        "friendsofphp/php-cs-fixer": "^3.64"
+    },
+    "autoload": {"psr-4": {"App\\": "app/src/"}},
+    "autoload-dev": {"psr-4": {"App\\Tests\\": "app/tests/"}},
+    "scripts": {
+        "test": "phpunit -c app/tests/phpunit.xml",
+        "analyse": "phpstan analyse -c phpstan.neon --memory-limit=1G",
+        "cs": "php-cs-fixer fix --dry-run --diff",
+        "cs-fix": "php-cs-fixer fix",
+        "leak": "php app/bin/check-leak.php"
+    },
+    "config": {"sort-packages": true, "platform": {"php": "8.2.0"}}
+}

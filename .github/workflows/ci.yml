@@ -1,0 +1,46 @@
+# SPDX-License-Identifier: MIT
+# Copyright (C) 2026 Torsten B. (https://github.com/trstnbde)
+# Checks on every push and pull request: PHPUnit, PHPStan, coding standard, key leak test, JS unit tests.
+# The end-to-end tests (Playwright) run locally; they need a browser and partly a running instance.
+
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  php:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          extensions: mbstring, pdo_mysql, sodium, zip
+          coverage: none
+          tools: composer
+      - run: composer install --no-interaction --no-progress
+      - name: PHPUnit
+        run: composer test
+      - name: PHPStan
+        run: composer analyse
+      - name: PHP CS Fixer
+        run: composer cs
+      - name: Key leak test
+        run: php app/bin/check-leak.php
+      - name: Release package builds
+        run: php tools/build-release.php --out=/tmp/dist
+
+  js:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: JS unit tests (shared vectors, calculator)
+        run: npm run unit

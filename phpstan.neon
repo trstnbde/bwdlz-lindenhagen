@@ -1,0 +1,10 @@
+# SPDX-License-Identifier: MIT
+# Copyright (C) 2026 Torsten B. (https://github.com/trstnbde)
+parameters:
+    level: 8
+    paths:
+        - app/src
+        - app/bin
+    excludePaths:
+        - app/config.php (?)
+    treatPhpDocTypesAsCertain: false
