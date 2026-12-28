@@ -1,0 +1,5 @@
+#!/bin/sh
+# Prüft die vorgemerkten Änderungen auf Secrets.
+# Aktivieren, einmal je Klon: git config core.hooksPath .githooks
+command -v gitleaks >/dev/null 2>&1 || { echo "gitleaks fehlt, Commit abgebrochen." >&2; exit 1; }
+exec gitleaks git --pre-commit --staged --redact --verbose --no-banner

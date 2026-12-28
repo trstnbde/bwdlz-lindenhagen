@@ -16,6 +16,23 @@
 /CLAUDE.local.md
 /.env
 /.env.*
+!.env.example
 /dist/
 .DS_Store
 Thumbs.db
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.kdbx
+*.pem
+*.key
+keys.txt
+
+# Claude Code, persönlich (/CLAUDE.md siehe oben: das Repo ist öffentlich)
+.claude/settings.local.json
+
+# Build und System
+build/
+coverage/

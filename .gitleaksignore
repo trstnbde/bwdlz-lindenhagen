@@ -1,0 +1,2 @@
+# Fehlalarm: erfundener SEED_SECRET-Testwert für PHPUnit, in keiner Installation verwendet.
+f871355986957e16d20b8c64043b507c3bf1fb16:app/tests/bootstrap.php:generic-api-key:15
