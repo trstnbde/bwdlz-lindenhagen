@@ -5,7 +5,7 @@
     "license": "MIT",
     "homepage": "https://github.com/trstnbde/bwdlz-lindenhagen",
     "support": {"source": "https://github.com/trstnbde/bwdlz-lindenhagen", "issues": "https://github.com/trstnbde/bwdlz-lindenhagen/issues"},
-    "authors": [{"name": "Torsten B.", "homepage": "https://github.com/trstnbde"}],
+    "authors": [{"name": "Torsten B.", "email": "241309712+trstnbde@users.noreply.github.com", "homepage": "https://github.com/trstnbde"}],
     "require": {
         "php": ">=8.2",
         "ext-pdo": "*",

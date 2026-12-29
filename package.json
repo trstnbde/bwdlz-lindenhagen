@@ -4,6 +4,11 @@
   "version": "1.0.0",
   "description": "E2E tests (Playwright, local only). Not needed on the server.",
   "license": "MIT",
+  "author": {
+    "name": "Torsten B.",
+    "email": "241309712+trstnbde@users.noreply.github.com",
+    "url": "https://github.com/trstnbde"
+  },
   "type": "module",
   "scripts": {
     "e2e": "playwright test",
